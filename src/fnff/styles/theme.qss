@@ -1,0 +1,111 @@
+QMainWindow {
+    background-color: #0a1020;
+    color: #e7f4ff;
+}
+
+QWidget {
+    background-color: #0a1020;
+    color: #e7f4ff;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+}
+
+QGroupBox {
+    border: 1px solid #283a58;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 5px;
+    color: #4dd9ff;
+    font-weight: bold;
+}
+
+QLineEdit, QSpinBox, QTextEdit, QComboBox, QListWidget {
+    background-color: #121a2d;
+    color: #e7f4ff;
+    border: 1px solid #283a58;
+    padding: 5px;
+}
+
+QPushButton {
+    background-color: #8f6bff;
+    border: 1px solid #ff5fa2;
+    color: #e7f4ff;
+    padding: 10px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #ff5fa2;
+    color: #0a1020;
+}
+
+QCheckBox {
+    color: #a7b7d4;
+}
+
+QLabel {
+    color: #a7b7d4;
+}
+
+QSpinBox::up-button, QSpinBox::down-button {
+    background-color: #283a58;
+    border: none;
+}
+
+QSpinBox::up-button:hover, QSpinBox::down-button:hover {
+    background-color: #4dd9ff;
+}
+
+QTextEdit {
+    border: 1px solid #283a58;
+}
+
+QScrollBar:vertical {
+    border: 1px solid #283a58;
+    background: #121a2d;
+    width: 12px;
+    margin: 22px 0 22px 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #4dd9ff;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QAbstractItemView {
+    background-color: #121a2d;
+    color: #e7f4ff;
+    selection-background-color: #4dd9ff;
+    selection-color: #0a1020;
+}
+
+QCheckBox {
+    color: #e7f4ff;
+    font-weight: 700;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #4dd9ff;
+    background-color: #121a2d;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #4dd9ff;
+    border: 2px solid #ff5fa2;
+}
+

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/fnff/combatants-store.schema.json",
+  "title": "FNFF Combatant Store",
+  "type": "object",
+  "required": ["version", "combatants"],
+  "properties": {
+    "version": {"const": 1},
+    "combatants": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/combatant"}
+    }
+  },
+  "$defs": {
+    "combatant": {
+      "type": "object",
+      "required": ["name", "ref", "tco", "damage_accumulated", "sp_by_location"],
+      "properties": {
+        "name": {"type": "string"},
+        "ref": {"type": "integer"},
+        "skill_handguns": {"type": "integer"},
+        "skill_rifle": {"type": "integer"},
+        "skill_archery": {"type": "integer"},
+        "skill_heavy": {"type": "integer"},
+        "skill_melee": {"type": "integer"},
+        "skill_fencing": {"type": "integer"},
+        "skill_brawling": {"type": "integer"},
+        "martial_arts_style": {"type": ["string", "null"]},
+        "martial_arts_skill": {"type": "integer"},
+        "weapon_name": {"type": ["string", "null"]},
+        "combat_sense": {"type": "integer"},
+        "vc_total": {"type": "integer"},
+        "tco": {"type": "integer"},
+        "tco_bonus": {"type": "integer"},
+        "vit": {"type": "integer"},
+        "mtc": {"type": "integer"},
+        "damage_accumulated": {"type": "integer"},
+        "sp_by_location": {"type": "object"},
+        "stun_immune": {"type": "boolean"},
+        "poison_immune": {"type": "boolean"}
+      }
+    }
+  }
+}
